@@ -21,15 +21,15 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
 <table>
   <tr>
     <td valign="middle"><b>Learning</b></td>
-    <td valign="middle">RF signal processing, deep learning for sensing, and game AI (search under hidden information)</td>
+    <td valign="middle">RF signal processing · deep learning for sensing · game AI (search under hidden information)</td>
   </tr>
   <tr>
     <td valign="middle"><b>Current&nbsp;work</b></td>
-    <td valign="middle">WiFi CSI vital-sign sensing, NFC water detection on touchscreens, and passive RF localization with PlutoSDR</td>
+    <td valign="middle">WiFi CSI vital-sign sensing · NFC water detection on touchscreens · passive RF localization with PlutoSDR</td>
   </tr>
   <tr>
     <td valign="middle"><b>Spoken&nbsp;languages</b></td>
-    <td valign="middle">Korean, English, Mandarin</td>
+    <td valign="middle">Korean · English · Mandarin</td>
   </tr>
   <tr>
     <td valign="middle"><b>Beyond&nbsp;research</b></td>
