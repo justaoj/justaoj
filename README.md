@@ -32,6 +32,10 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     <td valign="middle">Korean, English, Mandarin</td>
   </tr>
   <tr>
+    <td valign="middle"><b>Also</b></td>
+    <td valign="middle">UI/UX design (OutLoud's gesture-first redesign) · IBM Qiskit Global Summer School 2026, Advanced Track</td>
+  </tr>
+  <tr>
     <td valign="middle"><b>Side&nbsp;quest</b></td>
     <td valign="middle">My Pokémon Showdown bot climbed from 1000 to 2009 rating in its first 100 ladder games</td>
   </tr>
@@ -41,60 +45,28 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
 
 <table>
   <tr>
-    <td valign="middle"><b>Languages</b></td>
+    <td valign="middle"><b>Languages &amp; apps</b></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
-      <img src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C">
       <img src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
       <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-      <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/-Verilog-555555?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI%2BPHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjEyIiBoZWlnaHQ9IjEyIiByeD0iMS41Ii8%2BPHJlY3QgeD0iOS41IiB5PSI5LjUiIHdpZHRoPSI1IiBoZWlnaHQ9IjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0ibm9uZSIvPjxwYXRoIGQ9Ik05IDJ2M00xMiAydjNNMTUgMnYzTTkgMTl2M00xMiAxOXYzTTE1IDE5djNNMiA5aDNNMiAxMmgzTTIgMTVoM00xOSA5aDNNMTkgMTJoM00xOSAxNWgzIi8%2BPC9zdmc%2BCg%3D%3D" alt="Verilog">
-      <img src="https://img.shields.io/badge/-RISC--V-283272?style=flat-square&logo=riscv&logoColor=white" alt="RISC-V">
+      <img src="https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native">
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>RF & wireless sensing</b></td>
+    <td valign="middle"><b>RF &amp; wireless sensing</b></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/-PlutoSDR-0067B9?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDExdjExTTggMjJoOCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iOSIgcj0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSJub25lIi8%2BPHBhdGggZD0iTTggNS41YTUgNSAwIDAgMCAwIDdNMTYgNS41YTUgNSAwIDAgMSAwIDdNNSAyLjVhOS41IDkuNSAwIDAgMCAwIDEzTTE5IDIuNWE5LjUgOS41IDAgMCAxIDAgMTMiLz48L3N2Zz4K" alt="PlutoSDR">
       <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
       <img src="https://img.shields.io/badge/-WiFi%20CSI-4B5563?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEgMTJoM2wyLjUtNyA0IDE1IDMuNS0xMSAyLjUgNiAyLTNIMjMiLz48L3N2Zz4K" alt="WiFi CSI">
-      <img src="https://img.shields.io/badge/-NFC-002E5F?style=flat-square&logo=nfc&logoColor=white" alt="NFC">
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>ML & data</b></td>
+    <td valign="middle"><b>ML &amp; quantum</b></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
       <img src="https://img.shields.io/badge/-LiteRT-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="LiteRT">
-      <img src="https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
-      <img src="https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-      <img src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-      <img src="https://img.shields.io/badge/-SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy">
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>Quantum computing</b></td>
-    <td valign="middle">
       <img src="https://img.shields.io/badge/-Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white" alt="Qiskit">
-      <img src="https://img.shields.io/badge/-Qiskit%20Global%20Summer%20School%202026%20%C2%B7%20Advanced-6929C4?style=flat-square&logo=qiskit&logoColor=white" alt="IBM Qiskit Global Summer School 2026, Advanced Track">
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>UI/UX design</b></td>
-    <td valign="middle">
-      <img src="https://img.shields.io/badge/-UI%2FUX%20Design-D485FC?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDE5bDctNyAzIDMtNyA3eiIvPjxwYXRoIGQ9Ik0xOCAxM2wtMS41LTcuNUwyIDJsMy41IDE0LjVMMTMgMTh6Ii8%2BPHBhdGggZD0iTTIgMmw3LjYgNy42Ii8%2BPGNpcmNsZSBjeD0iMTEiIGN5PSIxMSIgcj0iMiIvPjwvc3ZnPgo%3D" alt="UI/UX Design">
-      <img src="https://img.shields.io/badge/-React%20Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native">
-      <img src="https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white" alt="Expo">
-      <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-      <img src="https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS">
-    </td>
-  </tr>
-  <tr>
-    <td valign="middle"><b>Apps & backend</b></td>
-    <td valign="middle">
-      <img src="https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
     </td>
   </tr>
 </table>
