@@ -5,7 +5,7 @@
   <img src="tagline-wave2.svg" width="440" alt="Turning everyday wireless signals into sensors">
 </p>
 <p align="center">
-  <img src="roxy2.gif" width="440" alt="welcome gif">
+  <img src="roxy2.gif" width="440" alt="Roxy Migurdia from Mushoku Tensei">
 </p>
 <p align="center">
   <a href="mailto:just_aoj@snu.ac.kr"><img src="https://img.shields.io/badge/-just__aoj@snu.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" width="147"></a>
@@ -84,7 +84,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     <td width="50%" valign="top">
       <h3><a href="https://github.com/justaoj/airendil-mobile">AIRENDIL Mobile</a>&nbsp; <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" align="absmiddle"> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" align="absmiddle"> <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" align="absmiddle"></h3>
       <p>Contact-free heart-rate sensing on an Android phone from two ESP32 WiFi boards. A small temporal convolutional network uses breathing phase to anticipate each beat.</p>
-      <p>Pruned and int8-quantized with LiteRT, it runs in about 1.5 ms per update on a Galaxy S22. In a one-person test against an Apple Watch, it cut the mean error from 8.6 bpm (signal processing alone) to 3.5 bpm.<br>&nbsp;</p>
+      <p>Pruned and int8-quantized with LiteRT, it runs in about 1.5 ms per update on a Galaxy S22. In a one-person test against an Apple Watch, it cut the mean error from 8.6 bpm (signal processing alone) to 2.9 bpm, about 3.5 bpm after pruning.<br>&nbsp;</p>
     </td>
   </tr>
   <tr>
