@@ -37,7 +37,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
   </tr>
   <tr>
     <td valign="middle"><b>Side&nbsp;Quest</b></td>
-    <td valign="middle">My Pokémon Showdown bot climbed from 1000 to 2009 rating in its first 100 ladder games!</td>
+    <td valign="middle">My Pokémon Showdown bot (v1) climbed from 1000 to 2009 rating in its first 100 ladder games!</td>
   </tr>
 </table>
 
