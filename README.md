@@ -21,22 +21,22 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
 <table>
   <tr>
     <td valign="middle"><b>Learning</b></td>
-    <td valign="middle">RF signal processing · deep learning for sensing · game AI (search under hidden information)</td>
+    <td valign="middle">RF signal processing · Deep learning for sensing · Game AI (search under hidden information)</td>
   </tr>
   <tr>
-    <td valign="middle"><b>Current&nbsp;work</b></td>
-    <td valign="middle">WiFi CSI vital-sign sensing · NFC water detection on touchscreens · passive RF localization with PlutoSDR</td>
+    <td valign="middle"><b>Current&nbsp;Work</b></td>
+    <td valign="middle">WiFi CSI vital-sign sensing · NFC water detection on touchscreens · Passive RF localization with PlutoSDR</td>
   </tr>
   <tr>
-    <td valign="middle"><b>Spoken&nbsp;languages</b></td>
+    <td valign="middle"><b>Spoken&nbsp;Languages</b></td>
     <td valign="middle">Korean · English · Mandarin</td>
   </tr>
   <tr>
-    <td valign="middle"><b>Beyond&nbsp;research</b></td>
+    <td valign="middle"><b>Beyond&nbsp;Research</b></td>
     <td valign="middle">UI/UX design (OutLoud's gesture-first redesign) · IBM Qiskit Global Summer School 2026, Advanced Track</td>
   </tr>
   <tr>
-    <td valign="middle"><b>Side&nbsp;quest</b></td>
+    <td valign="middle"><b>Side&nbsp;Quest</b></td>
     <td valign="middle">My Pokémon Showdown bot climbed from 1000 to 2009 rating in its first 100 ladder games</td>
   </tr>
 </table>
@@ -45,7 +45,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
 
 <table>
   <tr>
-    <td valign="middle"><b>Languages &amp; apps</b></td>
+    <td valign="middle"><b>Languages &amp; Apps</b></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
       <img src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
@@ -55,7 +55,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>RF &amp; wireless sensing</b></td>
+    <td valign="middle"><b>RF &amp; Wireless Sensing</b></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/-PlutoSDR-0067B9?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDExdjExTTggMjJoOCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iOSIgcj0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSJub25lIi8%2BPHBhdGggZD0iTTggNS41YTUgNSAwIDAgMCAwIDdNMTYgNS41YTUgNSAwIDAgMSAwIDdNNSAyLjVhOS41IDkuNSAwIDAgMCAwIDEzTTE5IDIuNWE5LjUgOS41IDAgMCAxIDAgMTMiLz48L3N2Zz4K" alt="PlutoSDR">
       <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
@@ -63,7 +63,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     </td>
   </tr>
   <tr>
-    <td valign="middle"><b>ML &amp; quantum</b></td>
+    <td valign="middle"><b>ML &amp; Quantum</b></td>
     <td valign="middle">
       <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
       <img src="https://img.shields.io/badge/-LiteRT-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="LiteRT">
@@ -119,7 +119,7 @@ Programming assignments from my courses at Seoul National University, all in <a 
   <tr>
     <td>Fall 2023</td>
     <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-2_computer-programming">Computer Programming</a></td>
-    <td>C++, Java</td>
+    <td>C++ · Java</td>
   </tr>
   <tr>
     <td>Spring 2024</td>
@@ -144,16 +144,16 @@ Programming assignments from my courses at Seoul National University, all in <a 
   <tr>
     <td>Spring 2026</td>
     <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-1_computer-architecture">Computer Architecture</a></td>
-    <td>RISC-V assembly, Verilog, C</td>
+    <td>RISC-V assembly · Verilog · C</td>
   </tr>
   <tr>
     <td>Fall 2026</td>
     <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_mobile-computing">Mobile Computing</a></td>
-    <td>Python (PyTorch, LiteRT)</td>
+    <td>Python (PyTorch · LiteRT)</td>
   </tr>
   <tr>
     <td>Fall 2026</td>
     <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_swpp">Principles and Practices of Software Development</a></td>
-    <td>Python (Django, LangGraph), Kotlin</td>
+    <td>Python (Django · LangGraph) · Kotlin</td>
   </tr>
 </table>
