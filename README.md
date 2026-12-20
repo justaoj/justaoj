@@ -103,7 +103,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
 
 ## Undergraduate Coursework
 
-Programming assignments from my Seoul National University courses, collected in the <a href="https://github.com/justaoj/snu_coursework">snu_coursework</a> repository.
+Programming assignments from my courses at Seoul National University, under <a href="https://github.com/justaoj/snu_coursework">snu_coursework</a>.
 
 <table>
   <tr>
