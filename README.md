@@ -123,3 +123,60 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     </td>
   </tr>
 </table>
+
+## Coursework
+
+Programming assignments from my courses at Seoul National University, all in <a href="https://github.com/justaoj/snu_coursework">snu_coursework</a>.
+
+<table>
+  <tr>
+    <th align="left">Semester</th>
+    <th align="left">Course</th>
+    <th align="left">Languages</th>
+  </tr>
+  <tr>
+    <td>Spring 2023</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-1_computing-basics">Computing Basics</a></td>
+    <td>Python (Colab)</td>
+  </tr>
+  <tr>
+    <td>Fall 2023</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-2_computer-programming">Computer Programming</a></td>
+    <td>C++, Java</td>
+  </tr>
+  <tr>
+    <td>Spring 2024</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2024-1_logic-design">Logic Design</a></td>
+    <td>Verilog</td>
+  </tr>
+  <tr>
+    <td>Fall 2024</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2024-2_data-structures">Data Structures</a></td>
+    <td>Java</td>
+  </tr>
+  <tr>
+    <td>Fall 2024</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2024-2_programming-practice">Programming Practice</a></td>
+    <td>C</td>
+  </tr>
+  <tr>
+    <td>Fall 2025</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2025-2_algorithms">Algorithms</a></td>
+    <td>Python</td>
+  </tr>
+  <tr>
+    <td>Spring 2026</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-1_computer-architecture">Computer Architecture</a></td>
+    <td>RISC-V assembly, Verilog, C</td>
+  </tr>
+  <tr>
+    <td>Fall 2026</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_mobile-computing">Mobile Computing</a></td>
+    <td>Python (PyTorch, LiteRT)</td>
+  </tr>
+  <tr>
+    <td>Fall 2026</td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_swpp">Principles and Practices of Software Development</a></td>
+    <td>Python (Django, LangGraph), Kotlin</td>
+  </tr>
+</table>
