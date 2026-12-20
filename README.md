@@ -148,7 +148,7 @@ Programming assignments from my courses at Seoul National University, under <a h
   </tr>
   <tr>
     <td>Fall 2026</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_mobile-computing">Mobile Computing</a></td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_mobile-computing">Mobile Computing and Its Applications</a></td>
     <td>Python (PyTorch · LiteRT)</td>
   </tr>
   <tr>
