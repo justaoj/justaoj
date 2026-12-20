@@ -136,7 +136,7 @@ Programming assignments from my courses at Seoul National University, all in <a 
   </tr>
   <tr>
     <td>Spring 2023</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-1_computing-basics">Computing Basics</a></td>
+    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-1_computing-basics">Basic Computing</a></td>
     <td>Python (Colab)</td>
   </tr>
   <tr>
