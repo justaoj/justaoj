@@ -110,7 +110,8 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/justaoj/airendil-mobile">AIRENDIL Mobile</a>&nbsp; <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" align="absmiddle"> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" align="absmiddle"> <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" align="absmiddle"></h3>
-      <p>Contact-free heart-rate sensing on an Android phone from two ESP32 WiFi boards. A small temporal convolutional network uses breathing phase to anticipate each beat; pruned and int8-quantized with LiteRT, it runs in about 1.5 ms per update on a Galaxy S22. In a one-person test against an Apple Watch, it cut the mean error from 8.6 bpm (signal processing alone) to 3.5 bpm.<br>&nbsp;</p>
+      <p>Contact-free heart-rate sensing on an Android phone from two ESP32 WiFi boards. A small temporal convolutional network uses breathing phase to anticipate each beat.</p>
+      <p>Pruned and int8-quantized with LiteRT, it runs in about 1.5 ms per update on a Galaxy S22. In a one-person test against an Apple Watch, it cut the mean error from 8.6 bpm (signal processing alone) to 3.5 bpm.<br>&nbsp;</p>
     </td>
   </tr>
   <tr>
