@@ -4,7 +4,9 @@
 <p align="center">
   <img src="https://media1.tenor.com/m/E3K6OHXt0z8AAAAd/roxy-migurdia-roxy.gif" width="440" alt="welcome gif">
 </p>
-<p align="center"><i>Turning everyday wireless signals into sensors</i></p>
+<p align="center">
+  <img src="tagline.svg" width="440" alt="Turning everyday wireless signals into sensors">
+</p>
 <p align="center">
   <a href="mailto:just_aoj@snu.ac.kr"><img src="https://img.shields.io/badge/-just__aoj@snu.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" width="147"></a>
   <a href="https://www.linkedin.com/in/justaoj/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMSIgeT0iMSIgd2lkdGg9IjIyIiBoZWlnaHQ9IjIyIiByeD0iNCIgZmlsbD0iI2ZmZiIvPjxnIGZpbGw9IiMwQTY2QzIiPjxjaXJjbGUgY3g9IjciIGN5PSI2LjYiIHI9IjIiLz48cmVjdCB4PSI1LjMiIHk9IjkuNiIgd2lkdGg9IjMuNCIgaGVpZ2h0PSI5LjYiLz48cGF0aCBkPSJNMTAuNyA5LjZoMy4ydjEuNWMuNi0xIDEuOC0xLjggMy40LTEuOCAyLjYgMCAzLjQgMS43IDMuNCA0LjJ2NS43aC0zLjR2LTVjMC0xLjMtLjMtMi4yLTEuNS0yLjJzLTEuNy45LTEuNyAyLjJ2NWgtMy40eiIvPjwvZz48L3N2Zz4K" alt="LinkedIn" width="81"></a>
