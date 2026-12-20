@@ -32,7 +32,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     <td valign="middle">Korean, English, Mandarin</td>
   </tr>
   <tr>
-    <td valign="middle"><b>Also</b></td>
+    <td valign="middle"><b>Beyond&nbsp;research</b></td>
     <td valign="middle">UI/UX design (OutLoud's gesture-first redesign) · IBM Qiskit Global Summer School 2026, Advanced Track</td>
   </tr>
   <tr>
