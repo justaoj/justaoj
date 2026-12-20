@@ -106,7 +106,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
     <td width="50%" valign="top">
       <h3><a href="https://github.com/justaoj/cynthia_bot">cynthia_bot</a>&nbsp; <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" align="absmiddle"></h3>
       <p>A bot that plays Pokémon Showdown's Gen 9 Random Battle by itself. It infers the opponent's hidden sets and searches for the best move. Went 73–27 in its first 100 rated games.</p>
-      <p><b>Now:</b> tuning the search to pull ahead of Foul Play, the leading open-source bot. The best candidate leads it 215–185 over 400 games, and learned evaluators are being tested inside the search.<br>&nbsp;</p>
+      <p><b>In progress:</b> tuning the search to pull ahead of Foul Play, the leading open-source bot. The best candidate leads it 215–185 over 400 games, and learned evaluators are being tested inside the search.<br>&nbsp;</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/justaoj/airendil-mobile">AIRENDIL Mobile</a>&nbsp; <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" align="absmiddle"> <img src="https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" align="absmiddle"> <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" align="absmiddle"></h3>
