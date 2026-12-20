@@ -5,7 +5,7 @@
   <img src="tagline-wave2.svg" width="440" alt="Turning everyday wireless signals into sensors">
 </p>
 <p align="center">
-  <img src="https://media1.tenor.com/m/E3K6OHXt0z8AAAAd/roxy-migurdia-roxy.gif" width="440" alt="welcome gif">
+  <img src="roxy.gif" width="440" alt="welcome gif">
 </p>
 <p align="center">
   <a href="mailto:just_aoj@snu.ac.kr"><img src="https://img.shields.io/badge/-just__aoj@snu.ac.kr-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" width="147"></a>
