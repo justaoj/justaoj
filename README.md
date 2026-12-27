@@ -2,9 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+JJ!;CSE+%40+Seoul+National+University" alt="Hi, I'm JJ">
 </p>
 <p align="center">
-  <img src="tagline-wave2.svg" width="440" alt="Turning everyday wireless signals into sensors">
-</p>
-<p align="center">
   <img src="roxy2.gif" width="440" alt="Roxy Migurdia from Mushoku Tensei">
 </p>
 <p align="center">
