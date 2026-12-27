@@ -75,7 +75,7 @@ I'm a Computer Science and Engineering major at **Seoul National University** an
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/justaoj/gloRFINDel">gloRFINDel</a>&nbsp; <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" align="absmiddle"> <img src="https://img.shields.io/badge/-PlutoSDR-0067B9?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDExdjExTTggMjJoOCIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iOSIgcj0iMiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSJub25lIi8%2BPHBhdGggZD0iTTggNS41YTUgNSAwIDAgMCAwIDdNMTYgNS41YTUgNSAwIDAgMSAwIDdNNSAyLjVhOS41IDkuNSAwIDAgMCAwIDEzTTE5IDIuNWE5LjUgOS41IDAgMCAxIDAgMTMiLz48L3N2Zz4K" alt="PlutoSDR" align="absmiddle"> <img src="https://img.shields.io/badge/-ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32" align="absmiddle"></h3>
-      <p>Passive RF localization: locating ████████ ██████ indoors from the signals they already send out, using low-cost software-defined radios and ███████.</p>
+      <p>Passive RF localization: locating ████████ ██████ indoors from their uplink signals, using low-cost software-defined radios and ███████.</p>
       <p>A joint operation of the Meta Perception Lab and SNU's Institute of New Media and Communications (INMC). Current status: ████████. Code and details are restricted until declassified.<br>&nbsp;</p>
     </td>
     <td width="50%" valign="top">
