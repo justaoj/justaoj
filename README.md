@@ -65,55 +65,11 @@ I'm a Computer Science and Engineering major at <b>Seoul National University</b>
 
 <p align="center">Programming assignments from my courses at Seoul National University, under <a href="https://github.com/justaoj/snu_coursework">snu_coursework</a>.</p>
 
-<table align="center">
-  <tr>
-    <th align="left">Semester</th>
-    <th align="left">Course</th>
-    <th align="left">Languages</th>
-  </tr>
-  <tr>
-    <td>Spring 2023</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-1_computing-basics">Basic Computing</a></td>
-    <td>Python (Colab)</td>
-  </tr>
-  <tr>
-    <td>Fall 2023</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2023-2_computer-programming">Computer Programming</a></td>
-    <td>C++ · Java</td>
-  </tr>
-  <tr>
-    <td>Spring 2024</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2024-1_logic-design">Logic Design</a></td>
-    <td>Verilog</td>
-  </tr>
-  <tr>
-    <td>Fall 2024</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2024-2_data-structures">Data Structures</a></td>
-    <td>Java</td>
-  </tr>
-  <tr>
-    <td>Fall 2024</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2024-2_programming-practice">Programming Practice</a></td>
-    <td>C</td>
-  </tr>
-  <tr>
-    <td>Fall 2025</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2025-2_algorithms">Algorithms</a></td>
-    <td>Python</td>
-  </tr>
-  <tr>
-    <td>Spring 2026</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-1_computer-architecture">Computer Architecture</a></td>
-    <td>RISC-V assembly · Verilog · C</td>
-  </tr>
-  <tr>
-    <td>Fall 2026</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_mobile-computing">Mobile Computing and Its Applications</a></td>
-    <td>Python (PyTorch · LiteRT)</td>
-  </tr>
-  <tr>
-    <td>Fall 2026</td>
-    <td><a href="https://github.com/justaoj/snu_coursework/tree/main/2026-2_swpp">Principles and Practices of Software Development</a></td>
-    <td>Python (Django · LangGraph) · Kotlin</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/justaoj/snu_coursework"><picture>
+    <source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="art/courses-phone-dark.svg">
+    <source media="(max-width: 543px)" srcset="art/courses-phone-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="art/courses-dark.svg">
+    <img src="art/courses-light.svg" width="848" alt="Coursework map. Basic Computing: Python (Colab). Programming Practice (C) leads to Computer Programming (C++, Java), which leads to Data Structures (Java) and to Principles and Practices of Software Development (Python with Django and LangGraph, Kotlin). Data Structures also leads to Principles and Practices of Software Development and to Algorithms (Python). Logic Design (Verilog) leads to Computer Architecture (RISC-V assembly, Verilog, C). Mobile Computing and Its Applications: Python (PyTorch, LiteRT).">
+  </picture></a>
+</p>
