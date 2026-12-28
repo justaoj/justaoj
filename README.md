@@ -16,7 +16,7 @@
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/k-stack-dark.svg"><img src="art/k-stack-light.svg" width="364" height="48" alt="Tech Stack"></picture></h3>
 
-<p align="center"><picture><source media="(max-width: 1179px) and (prefers-color-scheme: dark)" srcset="art/stack-phone-dark.svg"><source media="(max-width: 1179px)" srcset="art/stack-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/stack-dark.svg"><img src="art/stack-light.svg" alt="Tech Stack: Python, Java, C++, Kotlin, React Native, PlutoSDR, ESP32, WiFi CSI, PyTorch, LiteRT, Qiskit"></picture></p>
+<p align="center"><picture><source media="(max-width: 1179px) and (prefers-color-scheme: dark)" srcset="art/slots-phone-dark.svg"><source media="(max-width: 1179px)" srcset="art/slots-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/slots-dark.svg"><img src="art/slots-light.svg" alt="Tech Stack: Python, Java, C++, Kotlin, React Native, PlutoSDR, ESP32, WiFi CSI, PyTorch, LiteRT, Qiskit"></picture></p>
 
 <h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/k-projects-dark.svg"><img src="art/k-projects-light.svg" width="364" height="48" alt="Projects"></picture></h3>
 
