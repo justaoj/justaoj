@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
-    <img src="banner-light.svg" width="408" alt="Jaewon Choi, CLS/CSE, Seoul National University">
+    <source media="(prefers-color-scheme: dark)" srcset="crest-dark.svg">
+    <img src="crest-light.svg" width="408" alt="Jaewon Choi, CLS/CSE, Seoul National University">
   </picture>
 </p>
 <p align="center">
