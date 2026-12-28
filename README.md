@@ -18,7 +18,7 @@
 
 <p align="center"><picture><source media="(max-width: 1179px) and (prefers-color-scheme: dark)" srcset="art/tech-phone-dark.svg"><source media="(max-width: 1179px)" srcset="art/tech-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/tech-dark.svg"><img src="art/tech-light.svg" alt="Tech Stack: Python, Java, C++, Kotlin, React Native, PlutoSDR, ESP32, WiFi CSI, PyTorch, LiteRT, Qiskit"></picture></p>
 
-<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/k-projects-dark.svg"><img src="art/k-projects-light.svg" width="364" height="48" alt="Projects"></picture></h3>
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="art/k-selected-dark.svg"><img src="art/k-selected-light.svg" width="364" height="48" alt="Selected Projects"></picture></h3>
 
 <p align="center">
 <a href="https://github.com/justaoj/gloRFINDel"><picture><source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="art/work-glorfindel-phone-dark.svg"><source media="(max-width: 543px)" srcset="art/work-glorfindel-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="art/work-glorfindel-dark.svg"><img src="art/work-glorfindel-light.svg" alt="gloRFINDel (Python, PlutoSDR, ESP32): Passive RF localization: locating wireless transmitters indoors from their uplink signals, using low-cost software-defined radios. A joint operation of the Meta Perception Lab and SNU&#x27;s Institute of New Media and Communications (INMC). Currently in progress. Code and details are restricted until declassified."></picture></a>
