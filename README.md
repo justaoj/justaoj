@@ -5,13 +5,13 @@
   </picture>
 </p>
 <p align="center">
-  <a href="mailto:just_aoj@snu.ac.kr"><picture><source media="(prefers-color-scheme: dark)" srcset="contact/email-dark.svg"><img src="contact/email-light.svg" width="74" height="28" alt="Email"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="contact/seed-dark.svg"><img src="contact/seed-light.svg" width="18" height="28" alt=""></picture>
-  <a href="https://github.com/justaoj/justaoj/blob/main/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="contact/cv-dark.svg"><img src="contact/cv-light.svg" width="57" height="28" alt="CV"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="contact/seed-dark.svg"><img src="contact/seed-light.svg" width="18" height="28" alt=""></picture>
-  <a href="https://www.linkedin.com/in/justaoj/"><picture><source media="(prefers-color-scheme: dark)" srcset="contact/linkedin-dark.svg"><img src="contact/linkedin-light.svg" width="97" height="28" alt="LinkedIn"></picture></a>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="contact/seed-dark.svg"><img src="contact/seed-light.svg" width="18" height="28" alt=""></picture>
-  <a href="https://minhaocui.github.io/mpl-lab/"><picture><source media="(prefers-color-scheme: dark)" srcset="contact/mpl-dark.svg"><img src="contact/mpl-light.svg" width="195" height="28" alt="Meta Perception Lab"></picture></a>
+  <a href="mailto:just_aoj@snu.ac.kr"><picture><source media="(prefers-color-scheme: dark)" srcset="links/email-dark.svg"><img src="links/email-light.svg" width="80" height="32" alt="Email"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="links/seed-dark.svg"><img src="links/seed-light.svg" width="16" height="32" alt=""></picture>
+  <a href="https://github.com/justaoj/justaoj/blob/main/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="links/cv-dark.svg"><img src="links/cv-light.svg" width="60" height="32" alt="CV"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="links/seed-dark.svg"><img src="links/seed-light.svg" width="16" height="32" alt=""></picture>
+  <a href="https://www.linkedin.com/in/justaoj/"><picture><source media="(prefers-color-scheme: dark)" srcset="links/linkedin-dark.svg"><img src="links/linkedin-light.svg" width="106" height="32" alt="LinkedIn"></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="links/seed-dark.svg"><img src="links/seed-light.svg" width="16" height="32" alt=""></picture>
+  <a href="https://minhaocui.github.io/mpl-lab/"><picture><source media="(prefers-color-scheme: dark)" srcset="links/mpl-dark.svg"><img src="links/mpl-light.svg" width="219" height="32" alt="Meta Perception Lab"></picture></a>
 </p>
 
 ## About Me
